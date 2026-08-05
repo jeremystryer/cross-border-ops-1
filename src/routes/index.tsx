@@ -275,7 +275,7 @@ function Insights() {
     { id: "7442245348959571968", height: 264 },
     { id: "7429650214531244032", height: 264 },
     { id: "7422650378032381953", height: 264 },
-    { id: "7417255542894686208", height: 427 },
+    { id: "7455278922168184832", height: 264 },
   ];
   return (
     <section id="insights" className="border-b border-border">
@@ -283,7 +283,7 @@ function Insights() {
         <SectionHeading
           eyebrow="Writing"
           title="Notes on US–Mexico operations."
-          description="Essays on the operating systems behind cross-border teams: how ownership, communication, and decision-making determine whether a team executes."
+          description="Short posts on what actually determines whether a cross-border team executes: ownership, communication, decision-making, and the operating systems that hold them together."
         />
         <div className="mt-16 grid gap-8 sm:grid-cols-2">
           {posts.map((p) => (
