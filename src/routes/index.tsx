@@ -275,7 +275,7 @@ function Insights() {
     { id: "7442245348959571968", height: 264 },
     { id: "7429650214531244032", height: 264 },
     { id: "7422650378032381953", height: 264 },
-    { id: "7417255542894686208", height: 427 },
+    { id: "7455278922168184832", height: 264 },
   ];
   return (
     <section id="insights" className="border-b border-border">
@@ -283,7 +283,7 @@ function Insights() {
         <SectionHeading
           eyebrow="Writing"
           title="Notes on US–Mexico operations."
-          description="Essays on the operating systems behind cross-border teams: how ownership, communication, and decision-making determine whether a team executes."
+          description="Short posts on what actually determines whether a cross-border team executes: ownership, communication, decision-making, and the operating systems that hold them together."
         />
         <div className="mt-16 grid gap-8 sm:grid-cols-2">
           {posts.map((p) => (
@@ -336,56 +336,19 @@ function Contact() {
               personal and typically come within two business days.
             </p>
 
-            <form className="mt-14 grid gap-10 md:grid-cols-2">
-              <Field label="Name" name="name" required />
-              <Field label="Company" name="company" required />
-              <Field label="Role" name="role" required />
-              <Field label="Email" name="email" type="email" required />
-              <div className="md:col-span-2">
-                <Field label="Challenge or situation" name="situation" textarea required />
-              </div>
-              <div className="md:col-span-2 pt-2">
-                <a
-                  href="mailto:me@jeremystryer.com"
-                  className="text-sm uppercase tracking-[0.18em] text-navy-foreground border-b border-navy-foreground pb-1 hover:opacity-70 transition-opacity"
-                >
-                  Send Note →
-                </a>
-              </div>
-            </form>
+            <div className="mt-14">
+              <a
+                href="mailto:me@jeremystryer.com"
+                className="inline-flex items-center gap-3 text-sm uppercase tracking-[0.18em] text-navy-foreground border-b border-navy-foreground pb-1 hover:opacity-70 transition-opacity"
+              >
+                me@jeremystryer.com
+                <span aria-hidden>→</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
-  );
-}
-
-function Field({
-  label,
-  name,
-  type = "text",
-  textarea = false,
-  required,
-}: {
-  label: string;
-  name: string;
-  type?: string;
-  textarea?: boolean;
-  required?: boolean;
-}) {
-  const base =
-    "mt-3 w-full border-0 border-b border-navy-foreground/25 bg-transparent px-0 py-2 text-base text-navy-foreground placeholder:text-navy-foreground/40 focus:border-navy-foreground focus:outline-none focus:ring-0";
-  return (
-    <label className="block">
-      <span className="text-xs uppercase tracking-[0.2em] text-navy-foreground/50">
-        {label}
-      </span>
-      {textarea ? (
-        <textarea name={name} required={required} rows={4} className={base} />
-      ) : (
-        <input name={name} type={type} required={required} className={base} />
-      )}
-    </label>
   );
 }
 
