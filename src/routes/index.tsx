@@ -298,6 +298,14 @@ function Insights() {
                 className="block w-full"
                 style={{ border: 0, height: p.height }}
               />
+              <a
+                href={`https://www.linkedin.com/feed/update/urn:li:share:${p.id}`}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 block text-xs uppercase tracking-[0.18em] text-muted-foreground hover:text-foreground transition-colors"
+              >
+                View post on LinkedIn →
+              </a>
             </div>
           ))}
         </div>
