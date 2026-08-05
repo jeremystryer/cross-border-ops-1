@@ -271,6 +271,12 @@ function About() {
 }
 
 function Insights() {
+  const posts = [
+    { id: "7442245348959571968", height: 264 },
+    { id: "7429650214531244032", height: 264 },
+    { id: "7422650378032381953", height: 264 },
+    { id: "7417255542894686208", height: 427 },
+  ];
   return (
     <section id="insights" className="border-b border-border">
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
@@ -279,6 +285,22 @@ function Insights() {
           title="Notes on US–Mexico operations."
           description="Essays on the operating systems behind cross-border teams: how ownership, communication, and decision-making determine whether a team executes."
         />
+        <div className="mt-16 grid gap-8 sm:grid-cols-2">
+          {posts.map((p) => (
+            <div key={p.id} className="min-w-0 border border-border bg-background p-2">
+              <iframe
+                src={`https://www.linkedin.com/embed/feed/update/urn:li:share:${p.id}?collapsed=1`}
+                height={p.height}
+                width="504"
+                title="Embedded LinkedIn post"
+                allowFullScreen
+                loading="lazy"
+                className="block w-full"
+                style={{ border: 0, height: p.height }}
+              />
+            </div>
+          ))}
+        </div>
         <div className="mt-12">
           <a
             href="https://www.linkedin.com/in/jeremystryer/"
@@ -293,6 +315,7 @@ function Insights() {
     </section>
   );
 }
+
 
 function Contact() {
   return (
