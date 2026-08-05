@@ -13,7 +13,7 @@ function Index() {
       <main>
         <Thesis />
         <Problem />
-        <Framework />
+        <Services />
         <About />
         <Insights />
         <Contact />
@@ -32,7 +32,7 @@ function Hero() {
             Stryer Operations
           </a>
           <nav className="hidden gap-10 text-xs uppercase tracking-[0.18em] text-navy-foreground/60 md:flex">
-            <a href="#framework" className="hover:text-navy-foreground transition-colors">Diagnostic</a>
+            <a href="#services" className="hover:text-navy-foreground transition-colors">Services</a>
             <a href="#about" className="hover:text-navy-foreground transition-colors">About</a>
             <a href="#insights" className="hover:text-navy-foreground transition-colors">Writing</a>
             <a href="#contact" className="hover:text-navy-foreground transition-colors">Contact</a>
@@ -79,7 +79,7 @@ function Thesis() {
           </div>
           <div className="md:col-span-8">
             <p className="font-serif text-2xl leading-snug text-foreground md:text-4xl">
-              Most US–Mexico operating problems are not talent problems, culture
+              Most US-Mexico operating problems are not talent problems, culture
               problems, or language problems. They are structural: the operating
               model was never designed for a distributed, cross-border team.
             </p>
@@ -182,37 +182,56 @@ function Problem() {
   );
 }
 
-function Framework() {
-  const areas = [
-    { n: "01", title: "Operating Model", q: "Are roles, responsibilities, and decision rights clear?" },
-    { n: "02", title: "Communication System", q: "Do teams have mechanisms to align expectations, priorities, and feedback?" },
-    { n: "03", title: "Decision Architecture", q: "Can the organization move quickly without unnecessary escalation?" },
-    { n: "04", title: "Scalable Processes", q: "Are workflows documented, repeatable, and independent of individuals?" },
-    { n: "05", title: "Cross-Border Alignment", q: "Are both sides operating from shared expectations, assumptions, and goals?" },
+function Services() {
+  const services = [
+    {
+      n: "01",
+      title: "Operations Diagnostic",
+      description:
+        "A focused assessment of what's breaking as the Mexico operation scales: communication gaps, reporting, delivery reliability.",
+    },
+    {
+      n: "02",
+      title: "Advisory & Coaching",
+      description:
+        "Ongoing guidance for leaders managing the friction of running distributed US-Mexico teams.",
+    },
+    {
+      n: "03",
+      title: "Fractional COO",
+      description:
+        "Senior operational leadership, part-time, for companies that need it without a full-time hire.",
+    },
+    {
+      n: "04",
+      title: "Mexico Talent",
+      description:
+        "Recruiting support for building local leadership and operational teams in Mexico.",
+    },
   ];
   return (
-    <section id="framework" className="border-b border-border">
+    <section id="services" className="border-b border-border">
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
         <SectionHeading
-          eyebrow="The Framework"
-          title="The US–Mexico Operations Diagnostic."
-          description="A structured assessment across five operating capabilities required to scale a cross-border team."
+          eyebrow="Services"
+          title="How I work with leaders."
+          description="Four ways to engage, depending on where you are in the Mexico operating journey."
         />
 
         <div className="mt-16 border-t border-border">
-          {areas.map((a) => (
+          {services.map((s) => (
             <div
-              key={a.n}
+              key={s.n}
               className="grid grid-cols-12 gap-6 border-b border-border py-8 md:gap-10 md:py-10"
             >
               <div className="col-span-2 text-xs tabular-nums tracking-widest text-muted-foreground md:col-span-1">
-                {a.n}
+                {s.n}
               </div>
               <div className="col-span-10 font-serif text-xl text-foreground md:col-span-4 md:text-2xl">
-                {a.title}
+                {s.title}
               </div>
               <div className="col-span-12 text-base leading-relaxed text-muted-foreground md:col-span-7 md:text-lg">
-                {a.q}
+                {s.description}
               </div>
             </div>
           ))}
@@ -251,7 +270,7 @@ function About() {
           <div className="md:col-span-8 space-y-6 text-base leading-relaxed text-muted-foreground md:text-lg">
             <p>
               Jeremy Stryer has spent his career as a COO, founder, and operator
-              building and managing teams across the US–Mexico border.
+              building and managing teams across the US-Mexico border.
             </p>
             <p>
               His focus is helping US companies understand and improve the
@@ -282,7 +301,7 @@ function Insights() {
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
         <SectionHeading
           eyebrow="Writing"
-          title="Notes on US–Mexico operations."
+          title="Notes on US-Mexico operations."
           description="Short posts on what actually determines whether a cross-border team executes: ownership, communication, decision-making, and the operating systems that hold them together."
         />
         <div className="mt-16 grid gap-8 sm:grid-cols-2">
@@ -365,7 +384,7 @@ function Footer() {
     <footer className="bg-background">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-6 py-10 text-xs uppercase tracking-[0.18em] text-muted-foreground md:flex-row md:items-center md:justify-between md:px-10">
         <div>© {new Date().getFullYear()} Stryer Operations</div>
-        <div>Building US–Mexico Organizations</div>
+        <div>Building US-Mexico Organizations</div>
       </div>
     </footer>
   );
