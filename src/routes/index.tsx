@@ -14,8 +14,8 @@ function Index() {
         <Thesis />
         <Problem />
         <Services />
-        <About />
         <Insights />
+        <About />
         <Contact />
       </main>
       <Footer />
