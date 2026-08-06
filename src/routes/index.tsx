@@ -11,7 +11,6 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground font-sans antialiased">
       <Hero />
       <main>
-        <Thesis />
         <Problem />
         <Services />
         <Insights />
@@ -67,33 +66,6 @@ function Hero() {
   );
 }
 
-function Thesis() {
-  return (
-    <section className="border-b border-border">
-      <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
-        <div className="grid gap-16 md:grid-cols-12">
-          <div className="md:col-span-4">
-            <p className="text-xs uppercase tracking-[0.24em] text-muted-foreground">
-              Thesis
-            </p>
-          </div>
-          <div className="md:col-span-8">
-            <p className="font-serif text-2xl leading-snug text-foreground md:text-4xl">
-              Most US-Mexico operating problems are not talent problems, culture
-              problems, or language problems. They are structural: the operating
-              model was never designed for a distributed, cross-border team.
-            </p>
-            <p className="mt-10 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              The result is quiet friction. Missed handoffs, escalating
-              decisions, duplicated work, and leaders who cannot explain why a
-              capable team is not executing.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function SectionHeading({
   eyebrow,
@@ -157,8 +129,8 @@ function Problem() {
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
         <SectionHeading
           eyebrow="The Problem"
-          title="Where cross-border teams quietly break."
-          description="These breakdowns never announce themselves. They surface as missed deadlines, staff turnover, and leadership frustration that has no obvious cause."
+          title="Most US-Mexico operating problems are structural: the operating model was never designed for a distributed, cross-border team."
+          description="The result is quiet friction. Missed handoffs, escalating decisions, duplicated work, and leaders who cannot explain why a capable team is not executing."
         />
         <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
           {points.map((p) => (
@@ -242,7 +214,7 @@ function Services() {
             href="#contact"
             className="inline-flex items-center gap-3 text-sm uppercase tracking-[0.18em] text-foreground border-b border-foreground pb-1 hover:text-accent hover:border-accent transition-colors"
           >
-            Request the diagnostic
+            Contact me
             <span aria-hidden>→</span>
           </a>
         </div>
