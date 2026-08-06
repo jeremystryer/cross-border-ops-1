@@ -33,8 +33,8 @@ function Hero() {
           </a>
           <nav className="hidden gap-10 text-xs uppercase tracking-[0.18em] text-navy-foreground/60 md:flex">
             <a href="#services" className="hover:text-navy-foreground transition-colors">Services</a>
-            <a href="#about" className="hover:text-navy-foreground transition-colors">About</a>
             <a href="#insights" className="hover:text-navy-foreground transition-colors">Writing</a>
+            <a href="#about" className="hover:text-navy-foreground transition-colors">About</a>
             <a href="#contact" className="hover:text-navy-foreground transition-colors">Contact</a>
           </nav>
         </header>
