@@ -66,33 +66,6 @@ function Hero() {
   );
 }
 
-function Thesis() {
-  return (
-    <section className="border-b border-border">
-      <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
-        <div className="grid gap-16 md:grid-cols-12">
-          <div className="md:col-span-4">
-            <p className="text-xs uppercase tracking-[0.24em] text-muted-foreground">
-              Thesis
-            </p>
-          </div>
-          <div className="md:col-span-8">
-            <p className="font-serif text-2xl leading-snug text-foreground md:text-4xl">
-              Most US-Mexico operating problems are not talent problems, culture
-              problems, or language problems. They are structural: the operating
-              model was never designed for a distributed, cross-border team.
-            </p>
-            <p className="mt-10 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              The result is quiet friction. Missed handoffs, escalating
-              decisions, duplicated work, and leaders who cannot explain why a
-              capable team is not executing.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function SectionHeading({
   eyebrow,
