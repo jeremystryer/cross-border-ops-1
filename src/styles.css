@@ -20,7 +20,7 @@
 
 @theme inline {
   --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Schibsted Grotesk", Arial, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -102,7 +102,7 @@
   --sidebar-border: oklch(0.88 0.006 250);
   --sidebar-ring: oklch(0.42 0.06 250);
   --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Schibsted Grotesk", Arial, sans-serif;
 }
 
 .dark {
@@ -159,3 +159,68 @@
     color: var(--color-accent-foreground);
   }
 }
+
+/* Supplied agency advisory page, including system appearance preferences. */
+:root {
+  --agency-bg: oklch(1 0 0);
+  --agency-ink: oklch(0.252 0.055 265);
+  --agency-muted: oklch(0.462 0.042 265);
+  --agency-line: oklch(0.888 0.015 265);
+  --agency-accent: oklch(0.486 0.22 264);
+  --agency-on: oklch(1 0 0);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --agency-bg: oklch(0.206 0.039 265);
+    --agency-ink: oklch(0.958 0.01 265);
+    --agency-muted: oklch(0.799 0.03 265);
+    --agency-line: oklch(0.334 0.05 265);
+    --agency-accent: oklch(0.763 0.121 263);
+    --agency-on: oklch(0.206 0.039 265);
+    color-scheme: dark;
+  }
+}
+body { margin: 0; background: var(--agency-bg); }
+.agency-site {
+  min-height: 100vh;
+  background: var(--agency-bg);
+  color: var(--agency-ink);
+  font: 400 1.125rem/1.6 var(--font-sans);
+}
+.agency-site main, .agency-site header, .agency-site footer {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+.agency-site header { font-weight: 800; }
+.agency-site h1 {
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -.025em;
+  font-weight: 800;
+  margin: 3rem 0 1.5rem;
+}
+.agency-site h2 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+.agency-site p { max-width: 38rem; color: var(--agency-muted); margin: 1em 0; }
+.agency-site section { border-top: 1px solid var(--agency-line); padding: 2.5rem 0; }
+.agency-site ul { padding-left: 1.2rem; max-width: 38rem; list-style: disc; margin: 1em 0; }
+.agency-site li { margin-bottom: .6rem; }
+.agency-site strong { font-weight: 800; }
+.agency-site .btn {
+  display: inline-block;
+  background: var(--agency-accent);
+  color: var(--agency-on);
+  font-weight: 500;
+  text-decoration: none;
+  padding: .8rem 1.4rem;
+  border-radius: 4px;
+  margin: 1rem 0 2rem;
+}
+.agency-site .btn:focus-visible { outline: 3px solid var(--agency-ink); outline-offset: 3px; }
+.agency-site footer { color: var(--agency-muted); font-size: .95rem; }

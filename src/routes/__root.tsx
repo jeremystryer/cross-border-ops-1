@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -77,17 +78,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Jeremy Stryer | Building US-Mexico Organizations" },
+      { title: "Jeremy Stryer | Fractional COO for founder-led agencies" },
       {
         name: "description",
         content:
-          "Jeremy Stryer advises US executives on the operating systems behind cross-border teams: ownership, communication, decision-making, and execution in Mexico.",
+          "Fractional COO for founder-led agencies with 20 to 50 people and $5M to $15M in revenue.",
       },
       { name: "author", content: "Jeremy Stryer" },
-      { property: "og:title", content: "Jeremy Stryer | Building US-Mexico Organizations" },
+      { property: "og:title", content: "Jeremy Stryer | Fractional COO for founder-led agencies" },
       {
         property: "og:description",
-        content: "Insights and advisory on the operating systems behind US-Mexico teams.",
+        content: "Fractional COO for founder-led agencies with 20 to 50 people and $5M to $15M in revenue.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -98,7 +99,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap",
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
