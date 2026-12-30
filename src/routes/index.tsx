@@ -52,7 +52,7 @@ function Index() {
       <li><strong>Resource management lead</strong> for a $7M enterprise consulting portfolio, with five recruiters. Built performance and capacity dashboards and cleared a backlog of 40+ stalled roles across two countries.</li>
       <li><strong>Currently leading talent operations</strong> for a US healthcare consulting firm with seven service lines.</li>
       </ul>
-      <p>10+ years building and running service businesses and distributed teams. Bilingual in English and Spanish, based in Querétaro, Mexico.</p>
+      <p>Based in Mexico City.</p>
       <a className="btn" href="mailto:me@jeremystryer.com?subject=Agency%20operations%20call">Email me to set up a call</a>
       </section>
       </main>
